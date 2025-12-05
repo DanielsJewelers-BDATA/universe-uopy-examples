@@ -1,0 +1,13 @@
+[project]
+name = "slsp-manager"
+version = "0.1.0"
+description = "SLSP.MST Manager - Universe Database Example with uopy"
+requires-python = ">=3.8"
+dependencies = [
+    "flask>=2.3.0",
+    "uopy>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+dev-dependencies = []
